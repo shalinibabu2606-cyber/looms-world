@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOOMS WORLD | Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">LOOMS<span>WORLD.</span></div>
+
+    <nav>
+        <a href="#home" data-en="Home" data-ta="முகப்பு">Home</a>
+        <a href="#products" data-en="Shop" data-ta="கடைகள்">Shop</a>
+        <a href="#about" data-en="About" data-ta="எங்களைப் பற்றி">About</a>
+    </nav>
+
+    <div class="header-actions">
+        <button onclick="toggleLanguage()" class="lang">தமிழ் / EN</button>
+        <button onclick="showWishlist()">♡ <span id="wishCount">0</span></button>
+        <button onclick="showCart()">🛒 <span id="cartCount">0</span></button>
+    </div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">NEW COLLECTION 2026</p>
+        <h1 id="heroTitle">Fashion is<br>your identity.</h1>
+        <p id="heroText">Discover your style with LOOMS WORLD.</p>
+        <a href="#products" class="main-btn">Explore Collection →</a>
+    </div>
+</section>
+
+<section class="search-section">
+    <input type="text" id="searchInput"
+           placeholder="Search your favourite products..."
+           oninput="searchProducts()">
+    <button onclick="voiceSearch()">🎤</button>
+</section>
+
+<section class="products-section" id="products">
+    <div class="section-heading">
+        <p>OUR COLLECTION</p>
+        <h2>Find Your Style</h2>
+    </div>
+
+    <div class="categories">
+        <button onclick="filterProducts('All')">All</button>
+        <button onclick="filterProducts('T-Shirt')">T-Shirts</button>
+        <button onclick="filterProducts('Shirt')">Shirts</button>
+        <button onclick="filterProducts('Jeans')">Jeans</button>
+        <button onclick="filterProducts('Shoes')">Shoes</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>LOOMS WORLD</h2>
+    <p id="aboutText">Your fashion, your identity. Shop with confidence.</p>
+</section>
+
+<footer>
+    <h2>LOOMS WORLD</h2>
+    <p>Fashion for Everyone | © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
